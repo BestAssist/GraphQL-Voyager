@@ -12,5 +12,5 @@ WORKDIR example/webpack
 RUN npm install
 RUN npm test
 
-EXPOSE  9091
+EXPOSE  9090
 CMD npm start
